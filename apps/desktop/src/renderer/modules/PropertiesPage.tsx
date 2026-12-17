@@ -2,7 +2,9 @@ import React, { FormEvent, useEffect, useState } from 'react';
 import { Check, Edit3, Home, Plus, RefreshCw, Search, X } from 'lucide-react';
 import { ROLE_PERMISSIONS, StaffRole } from '@kingsfort/shared';
 
-const API = 'http://127.0.0.1:4310/api/workspace';
+import { API_BASE } from '../api-base';
+
+const API = API_BASE + '/workspace';
 type Owner = { name: string; phone: string; email?: string | null; isPrimary: boolean };
 type Property = { id: string; propertyCode: string; name: string; propertyType: string; location: string; fullAddress: string; transactionType: 'RENT'|'SALE'|'BOTH'; price: string; bedrooms?: number|null; bathrooms?: number|null; furnishingStatus?: string|null; availability: string; approval: string; description?: string|null; owners: Owner[] };
 type Props = { token: string; role: StaffRole };

@@ -2,7 +2,7 @@ import React, { FormEvent, useCallback, useEffect, useState } from 'react';
 import { canInviteRole, ROLE_LABELS, SUPPORTED_ROLES, StaffRole } from '@kingsfort/shared';
 import { RefreshCw, UserPlus } from 'lucide-react';
 
-const API = 'http://127.0.0.1:4310/api';
+import { API_BASE as API } from '../api-base';
 type StaffMember = {
   id: string; name: string; email: string; role: StaffRole; active: boolean;
   phone: string | null; department: string | null; jobTitle: string | null;

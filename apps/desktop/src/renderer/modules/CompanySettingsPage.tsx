@@ -1,7 +1,7 @@
 import React, { FormEvent, useCallback, useEffect, useState } from 'react';
 import { Check, RefreshCw, Save } from 'lucide-react';
 
-const API = 'http://127.0.0.1:4310/api';
+import { API_BASE as API } from '../api-base';
 type CompanyProfile = {
   id: string; name: string; email: string; phone: string | null; address: string | null;
   timezone: string; currency: string; logoUrl: string | null;
